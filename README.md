@@ -1,6 +1,6 @@
 ## Hi, I'm Ayomide Ajibola 👋
 
-`BSc Accounting` · `Audit, KPMG` · `MBA Finance` · `MS Data Analytics & Visualization`
+`BSc Accounting` · `Audit` · `MBA Finance` · `MS Data Analytics & Visualization`
 
 Data analytics, finance, and research administration professional working at the intersection of audit, AI, and fraud/anomaly detection.
 
