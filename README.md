@@ -2,7 +2,9 @@
 
 **Finance & Analytics Professional | Artificial Intelligence | Business Intelligence | Financial Systems**
 
-MBA in Finance | M.S. in Data Analytics & Visualization | B.Sc. in Accounting
+`MBA Finance` · `M.S. Data Analytics & Visualization` · `B.Sc. Accounting`
+
+[LinkedIn](https://www.linkedin.com/in/ayomide-ajibola-)
 
 ---
 
@@ -122,10 +124,3 @@ I am interested in developing analytical approaches that balance predictive perf
 - Artificial Intelligence and Decision Systems
 - Data Governance and Institutional Analytics
 
----
-
-## Connect
-
-Based in Maryland, United States.
-
-[LinkedIn](https://www.linkedin.com/in/ayomide-ajibola-)
